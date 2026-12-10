@@ -1,0 +1,13 @@
+# SCT Security & DevOps Guardrails
+.env
+.env.*
+*.exe
+*.apk
+*.bak
+*.zip
+*.tar.gz
+__pycache__/
+node_modules/
+dist/
+build/
+backups/
